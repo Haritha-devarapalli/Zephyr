@@ -1,0 +1,14 @@
+/ {
+    leds {
+        compatible = "gpio-leds";
+
+        led6: led_6 {
+            gpios = <&gpio0 10 GPIO_ACTIVE_HIGH>;
+            label = "Green LED 6";
+        };
+    };
+
+    aliases {
+        led6 = &led6;
+    };
+};
